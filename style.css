@@ -1,0 +1,348 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100d2d;
+    color: white;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: #17123b;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 26px;
+}
+
+.logo span {
+    color: #00c8ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #00c8ff;
+}
+
+.menu-btn {
+    display: none;
+    background: #00bfff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+/* HOME */
+.hero {
+    min-height: 430px;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: radial-gradient(circle at 80% 40%,
+        #30256b, #100d2d 60%);
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.small-title {
+    color: #00c8ff;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin: 10px 0;
+}
+
+.hero h1 span {
+    color: #00c8ff;
+}
+
+.hero h2 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #c5c2d9;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00bfff;
+    color: #100d2d;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: white;
+}
+
+/* PROFILE */
+.profile-circle {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,
+        #00c8ff, #5944bd);
+    border: 8px solid #292052;
+    box-shadow: 0 0 35px #007bff66;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+/* FEATURES */
+.features {
+    padding: 30px 10% 70px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.feature-card {
+    flex: 1;
+    min-width: 180px;
+    background: #30265f;
+    padding: 28px;
+    border-radius: 12px;
+}
+
+.feature-card h3 {
+    color: #00c8ff;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #c5c2d9;
+    font-size: 14px;
+}
+
+/* ABOUT */
+.about {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+.about h2, .skills h2,
+.projects h2, .contact h2 {
+    font-size: 32px;
+    margin: 10px 0 40px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    text-align: left;
+}
+
+.about-picture {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.about-circle {
+    width: 220px;
+    height: 270px;
+    background: linear-gradient(145deg,
+        #00bfff, #47358c);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    font-weight: bold;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    color: #00c8ff;
+    margin-bottom: 15px;
+}
+
+.about-text > p {
+    color: #c5c2d9;
+    margin-bottom: 20px;
+}
+
+.information {
+    background: #211b49;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.information p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* SKILLS AND PROJECTS */
+.skills, .projects {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project-card {
+    flex: 1;
+    min-width: 200px;
+    max-width: 330px;
+    padding: 30px;
+    background: #30265f;
+    border-radius: 12px;
+}
+
+.project-card h3 {
+    color: #00c8ff;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: #c5c2d9;
+    font-size: 14px;
+}
+
+/* CONTACT */
+.contact {
+    padding: 80px 10%;
+    text-align: center;
+    background: #17123b;
+}
+
+.contact-info {
+    max-width: 400px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+#message {
+    color: #00c8ff;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #0b0921;
+    text-align: center;
+    padding: 25px;
+    color: #aaa5c5;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 700px) {
+
+    header {
+        padding: 15px 6%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #17123b;
+        padding: 20px;
+    }
+
+    nav.active {
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 10px 0;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .profile-circle {
+        width: 190px;
+        height: 190px;
+        font-size: 45px;
+    }
+
+    .features {
+        padding: 20px 7% 50px;
+    }
+
+    .feature-card {
+        flex: 100%;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-circle {
+        width: 190px;
+        height: 230px;
+    }
+
+    .project-card {
+        flex: 100%;
+    }
+}
